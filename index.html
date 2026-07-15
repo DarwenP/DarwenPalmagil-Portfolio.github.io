@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Darwen C. Palma Gil | Technical Project Analyst & Engineer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="container">
+            <a href="#home" class="logo" aria-label="Portfolio Home">
+                <svg class="logo-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M19 6h-3V4c0-1.11-.89-2-2-2h-4c-1.11 0-2 .89-2 2v2H5c-1.11 0-2 .89-2 2v12c0 1.11.89 2 2 2h14c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-9-2h4v2h-4V4zm9 16H5V8h14v12z"/>
+                </svg>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#expertise">Expertise</a></li>
+                <li><a href="#portfolio">Selected Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-text">
+                <span class="greeting">Available for new opportunities</span>
+                <h1>Darwen Palma Gil</h1>
+                <h2>Technical Project Analyst & Software Engineer</h2>
+                <p>Bridging the gap between business strategy and technical execution. I specialize in breaking down complex requirements, architecting workflows, and delivering clear technical documentation.</p>
+                <div class="button-group">
+                    <a class="btn btn-primary">Explore Portfolio</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="assets/darwen.png" alt="Darwen Palma Gil">
+            </div>
+        </div>
+    </section>
+
+    <section id="expertise" class="bg-alt">
+        <div class="container">
+            <h2 class="section-title">Professional Expertise</h2>
+            <div class="divider"></div>
+            <p class="section-description">Translating high-level business goals into precise, actionable technical blueprints for development teams.</p>
+
+            <div class="grid-3">
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-clipboard-list"></i></div>
+                    <h3>Requirements Analysis</h3>
+                    <p class="card-text">Gathering requirements, identifying constraints, and structuring actionable developer tasks.</p>
+                    <div class="tech-stack"><span>Jira</span><span>Confluence</span><span>Agile</span></div>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-file-code"></i></div>
+                    <h3>System Documentation</h3>
+                    <p class="card-text">Authoring system architecture manuals, API specs, and onboarding handbooks.</p>
+                    <div class="tech-stack"><span>Markdown</span><span>OpenAPI</span><span>Wiki</span></div>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-diagram-project"></i></div>
+                    <h3>Process Modeling</h3>
+                    <p class="card-text">Designing functional workflows, user journeys, and system sequence maps.</p>
+                    <div class="tech-stack"><span>UML</span><span>BPMN 2.0</span><span>Miro</span></div>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-code"></i></div>
+                    <h3>Technical Skills</h3>
+                    <p class="card-text">Hands-on programming skills to collaborate directly with development teams.</p>
+                    <div class="tech-stack"><span>JavaScript</span><span>Python</span><span>Java</span><span>SQL</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio">
+        <div class="container">
+            <h2 class="section-title">Selected Projects</h2>
+            <div class="divider"></div>
+            <p class="section-description">A quick look at recent projects highlighting technical analysis and execution.</p>
+
+            <div class="grid-2">
+                <!-- Card 1: ACMES CORE Framework -->
+                <div class="project-card">
+                    <div class="project-img-wrapper">
+                        <img src="assets/login.png" alt="ACMES Preview" class="project-card-img">
+                    </div>
+                    <div class="project-card-content">
+                        <span class="project-category">Enterprise Software</span>
+                        <h3>ACMES CORE Framework</h3>
+                        <p class="project-desc">A management platform optimized through corporate workflow analysis to fix operational and team communication gaps.</p>
+                        <a href="#project-1-modal" class="project-link">View Project Details &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Card 2: BOOKHIVE -->
+                <div class="project-card">
+                    <div class="project-img-wrapper">
+                        <img src="assets/dashbook.png" alt="BOOKHIVE Preview" class="project-card-img">
+                    </div>
+                    <div class="project-card-content">
+                        <span class="project-category">UI Design & Frontend</span>
+                        <h3>BOOKHIVE</h3>
+                        <p class="project-desc">A modern book and library system designed and developed on the frontend to deliver a clean, responsive web interface.</p>
+                        <a href="#project-2-modal" class="project-link">View Project Details &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modals -->
+    <div id="project-1-modal" class="modal-overlay">
+        <div class="modal-content">
+            <a href="#portfolio" class="modal-close">&times;</a>
+            <span class="project-category">Enterprise Software</span>
+            <h3>ACMES CORE Framework</h3>
+            <div class="divider" style="margin-left: 0;"></div>
+            <div class="modal-gallery">
+                <img src="assets/login.png" alt="ACMES Dashboard" class="modal-gallery-img">
+                <img src="assets/dashboard.png" alt="ACMES Login" class="modal-gallery-img">
+            </div>
+            <p>The ACMES CORE Framework is an enterprise management platform developed to resolve fragmented company operations and bridge the gap between corporate workflows and software tooling. By translating complex business processes into clear requirements, the platform successfully aligned system features with organizational goals, boosting cross-department efficiency</p>
+            <div class="tech-stack" style="justify-content: flex-start; margin-top: 20px;">
+            </div>
+        </div>
+    </div>
+
+    <!-- BOOKHIVE Modal -->
+    <div id="project-2-modal" class="modal-overlay">
+        <div class="modal-content">
+            <a href="#portfolio" class="modal-close">&times;</a>
+            <span class="project-category">UI Design & Frontend</span>
+            <h3>BOOKHIVE</h3>
+            <div class="divider" style="margin-left: 0;"></div>
+            <div class="modal-gallery">
+                <img src="assets/dashbook.png" alt="BOOKHIVE Design Catalog" class="modal-gallery-img">
+                <img src="assets/dashbook2.png" alt="BOOKHIVE Borrowing System Interface" class="modal-gallery-img">
+            </div>
+            <p>BOOKHIVE is a digital library catalog system built with an emphasis on a modern, intuitive, and seamless user experience for book inventory tracking and reservations. Through clean frontend logic and meticulous layout design, the project resulted in a highly responsive, pixel-perfect web application.</p>
+            <div class="tech-stack" style="justify-content: flex-start; margin-top: 20px;">
+            </div>
+        </div>
+    </div>
+
+    <section id="contact" class="bg-alt">
+        <div class="container text-center">
+            <h2 class="section-title">Initiate a Conversation</h2>
+            <div class="divider"></div>
+            <p class="section-description">Whether you need a technical partner or want to discuss full-time roles, my inbox is open.</p>
+            <div class="contact-methods">
+                <a href="tel:+639068495781" class="contact-pill"><i class="fas fa-phone"></i> 09068495781</a>
+                <a href="mailto:palmagil.darwen@dnsc.edu.ph" class="contact-pill"><i class="fas fa-envelope"></i> palmagil.darwen@dnsc.edu.ph</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container text-center">
+        </div>
+    </footer>
+
+</body>
+</html>
