@@ -3,116 +3,215 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Darwen C. Palma Gil | Technical Project Analyst </title>
+    <title>Darwen C. Palma Gil | Technical Project Analyst</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+    <!-- Continuous Ultra-HD Circuit Background -->
+    <canvas id="circuit-canvas"></canvas>
+
     <header>
         <nav class="container">
-            <a href="#home" class="logo" aria-label="Portfolio Home">
+            <a href="#home" class="logo nav-tab" data-target="home" aria-label="Portfolio Home">
                 <svg class="logo-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                     <path d="M19 6h-3V4c0-1.11-.89-2-2-2h-4c-1.11 0-2 .89-2 2v2H5c-1.11 0-2 .89-2 2v12c0 1.11.89 2 2 2h14c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-9-2h4v2h-4V4zm9 16H5V8h14v12z"/>
                 </svg>
             </a>
             <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#expertise">Expertise</a></li>
-                <li><a href="#portfolio">Selected Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="#home" class="nav-tab active-tab" data-target="home">Home</a></li>
+                <li><a href="#expertise" class="nav-tab" data-target="expertise">Expertise</a></li>
+                <li><a href="#portfolio" class="nav-tab" data-target="portfolio">Selected Projects</a></li>
+                <li><a href="#contact" class="nav-tab" data-target="contact">Contact</a></li>
             </ul>
         </nav>
     </header>
 
-    <section id="home" class="hero">
-        <div class="container hero-container">
-            <div class="hero-text">
-                <span class="greeting">Available for new opportunities</span>
-                <h1>Darwen Palma Gil</h1>
-                <h2>Technical Project Analyst & Software Engineer</h2>
-                <p>Bridging the gap between business strategy and technical execution. I specialize in breaking down complex requirements, architecting workflows, and delivering clear technical documentation.</p>
-                <div class="button-group">
-                    <a class="btn btn-primary">Explore Portfolio</a>
+    <main class="spa-stage">
+        <!-- VIEW 1: HOME -->
+        <section id="home" class="hero spa-view active-view">
+            <div class="container hero-container">
+                <div class="hero-text">
+                    <span class="greeting">Available for new opportunities</span>
+                    <h1>Darwen Palma Gil</h1>
+                    <h2>Technical Project Analyst & Software Engineer</h2>
+                    <p>Bridging the gap between business strategy and technical execution. I specialize in breaking down complex requirements, architecting workflows, and delivering clear technical documentation.</p>
+                </div>
+                <div class="hero-image">
+                    <img src="darwen.png" alt="Darwen Palma Gil">
                 </div>
             </div>
-            <div class="hero-image">
-                <img src="darwen.png" alt="Darwen Palma Gil">
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <section id="expertise" class="bg-alt">
-        <div class="container">
-            <h2 class="section-title">Professional Expertise</h2>
-            <div class="divider"></div>
-            <p class="section-description">Translating high-level business goals into precise, actionable technical blueprints for development teams.</p>
+        <!-- VIEW 2: EXPERTISE -->
+        <section id="expertise" class="spa-view">
+            <div class="container">
+                <h2 class="section-title">Professional Expertise</h2>
+                <div class="divider"></div>
+                <p class="section-description">Translating high-level business goals into precise, actionable technical blueprints for development teams.</p>
 
-            <div class="grid-3">
-                <div class="card">
-                    <div class="card-icon"><i class="fas fa-clipboard-list"></i></div>
-                    <h3>Requirements Analysis</h3>
-                    <p class="card-text">Gathering requirements, identifying constraints, and structuring actionable developer tasks.</p>
-                    <div class="tech-stack"><span>Jira</span><span>Confluence</span><span>Incremental</span></div>
-                </div>
-                <div class="card">
-                    <div class="card-icon"><i class="fas fa-file-code"></i></div>
-                    <h3>System Documentation</h3>
-                    <p class="card-text">Authoring system architecture manuals, API specs, and onboarding handbooks.</p>
-                    <div class="tech-stack"><span>MDX</span><span>OpenAPI</span><span>Docusaurus</span></div>
-                </div>
-                <div class="card">
-                    <div class="card-icon"><i class="fas fa-diagram-project"></i></div>
-                    <h3>Process Modeling</h3>
-                    <p class="card-text">Designing functional workflows, user journeys, and system sequence maps.</p>
-                    <div class="tech-stack"><span>UML</span><span>BPMN 2.0</span><span>Draw.io</span></div>
-                </div>
-                <div class="card">
-                    <div class="card-icon"><i class="fas fa-code"></i></div>
-                    <h3>Technical Skills</h3>
-                    <p class="card-text">Hands-on programming skills to collaborate directly with development teams.</p>
-                    <div class="tech-stack"><span>JavaScript</span><span>Python</span><span>Java</span><span>SQL</span></div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="portfolio">
-        <div class="container">
-            <h2 class="section-title">Selected Projects</h2>
-            <div class="divider"></div>
-            <p class="section-description">A quick look at recent projects highlighting technical analysis and execution.</p>
-
-            <div class="grid-2">
-                <!-- Project Card 1: ACMES -->
-                <div class="project-card">
-                    <div class="project-img-wrapper">
-                        <img src="login.png" alt="ACMES Preview" class="project-card-img">
+                <div class="grid-3">
+                    <div class="card">
+                        <div class="card-icon"><i class="fas fa-clipboard-list"></i></div>
+                        <h3>Requirements Analysis</h3>
+                        <p class="card-text">Gathering requirements, identifying constraints, and structuring actionable developer tasks.</p>
+                        <div class="tech-stack"><span>Jira</span><span>Confluence</span><span>Incremental</span></div>
                     </div>
-                    <div class="project-card-content">
-                        <span class="project-category">Web Application</span>
-                        <h3>ACMES Project Management Website</h3>
-                        <p class="project-desc">A collaborative project management website optimized through workflow analysis to streamline team tasks and communication.</p>
-                        <a href="#project-1-modal" class="project-link">View Project Details &rarr;</a>
+                    <div class="card">
+                        <div class="card-icon"><i class="fas fa-file-code"></i></div>
+                        <h3>System Documentation</h3>
+                        <p class="card-text">Authoring system architecture manuals, API specs, and onboarding handbooks.</p>
+                        <div class="tech-stack"><span>MDX</span><span>OpenAPI</span><span>Docusaurus</span></div>
                     </div>
-                </div>
-
-                <!-- Project Card 2: BOOKHIVE -->
-                <div class="project-card">
-                    <div class="project-img-wrapper">
-                        <img src="dashbook.png" alt="BOOKHIVE Preview" class="project-card-img">
+                    <div class="card">
+                        <div class="card-icon"><i class="fas fa-diagram-project"></i></div>
+                        <h3>Process Modeling</h3>
+                        <p class="card-text">Designing functional workflows, user journeys, and system sequence maps.</p>
+                        <div class="tech-stack"><span>UML</span><span>BPMN 2.0</span><span>Draw.io</span></div>
                     </div>
-                    <div class="project-card-content">
-                        <span class="project-category">UI Design & Frontend</span>
-                        <h3>BOOKHIVE</h3>
-                        <p class="project-desc">A modern book and library system designed and developed on the frontend to deliver a clean, responsive web interface.</p>
-                        <a href="#project-2-modal" class="project-link">View Project Details &rarr;</a>
+                    <div class="card">
+                        <div class="card-icon"><i class="fas fa-code"></i></div>
+                        <h3>Technical Skills</h3>
+                        <p class="card-text">Hands-on programming skills to collaborate directly with development teams.</p>
+                        <div class="tech-stack"><span>JavaScript</span><span>Python</span><span>Java</span><span>SQL</span></div>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+
+        <!-- VIEW 3: SELECTED PROJECTS -->
+        <section id="portfolio" class="spa-view">
+            <div class="container">
+                <h2 class="section-title">Selected Projects</h2>
+                <div class="divider"></div>
+                <p class="section-description">A quick look at recent projects highlighting technical analysis and execution.</p>
+
+                <div class="grid-2">
+                    <!-- Project Card 1: ACMES -->
+                    <div class="project-card">
+                        <div class="project-img-wrapper">
+                            <img src="login.png" alt="ACMES Preview" class="project-card-img">
+                        </div>
+                        <div class="project-card-content">
+                            <span class="project-category">Web Application</span>
+                            <h3>ACMES Project Management Website</h3>
+                            <p class="project-desc">A collaborative project management website optimized through workflow analysis to streamline team tasks and communication.</p>
+                            <a href="#project-1-modal" class="project-link">View Project Details &rarr;</a>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 2: BOOKHIVE -->
+                    <div class="project-card">
+                        <div class="project-img-wrapper">
+                            <img src="dashbook.png" alt="BOOKHIVE Preview" class="project-card-img">
+                        </div>
+                        <div class="project-card-content">
+                            <span class="project-category">UI Design & Frontend</span>
+                            <h3>BOOKHIVE</h3>
+                            <p class="project-desc">A modern book and library system designed and developed on the frontend to deliver a clean, responsive web interface.</p>
+                            <a href="#project-2-modal" class="project-link">View Project Details &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- VIEW 4: CONTACT -->
+        <section id="contact" class="spa-view">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-title">Initiate a Conversation</h2>
+                    <div class="divider"></div>
+                    <p class="section-description">Open to Technical Project Analyst, Systems Analysis, and Software Engineering opportunities.</p>
+                </div>
+
+                <div class="contact-wrapper">
+                    <!-- Left Column: Direct Channels -->
+                    <div class="contact-panel">
+                        <span class="status-badge">
+                            <span class="status-dot"></span> Available for Full-Time & Consulting Roles
+                        </span>
+                        <h3>Direct Channels</h3>
+                        <p class="contact-subtext">Prefer direct communication? Reach out via email or phone, or copy my contact details with one click.</p>
+
+                        <div class="contact-channel-list">
+                            <div class="channel-item">
+                                <div class="channel-info">
+                                    <div class="channel-icon"><i class="fas fa-envelope"></i></div>
+                                    <div>
+                                        <span class="channel-label">Email Address</span>
+                                        <a href="mailto:palmagil.darwen@dnsc.edu.ph" class="channel-value">palmagil.darwen@dnsc.edu.ph</a>
+                                    </div>
+                                </div>
+                                <button type="button" class="copy-btn" onclick="copyContact('palmagil.darwen@dnsc.edu.ph', this)">Copy</button>
+                            </div>
+
+                            <div class="channel-item">
+                                <div class="channel-info">
+                                    <div class="channel-icon"><i class="fas fa-phone"></i></div>
+                                    <div>
+                                        <span class="channel-label">Phone / Mobile</span>
+                                        <a href="tel:+639068495781" class="channel-value">+63 906 849 5781</a>
+                                    </div>
+                                </div>
+                                <button type="button" class="copy-btn" onclick="copyContact('09068495781', this)">Copy</button>
+                            </div>
+
+                            <div class="channel-item">
+                                <div class="channel-info">
+                                    <div class="channel-icon"><i class="fas fa-location-dot"></i></div>
+                                    <div>
+                                        <span class="channel-label">Location & Timezone</span>
+                                        <span class="channel-value">Davao City, Philippines (GMT+8)</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Structured Inquiry Form -->
+                    <div class="contact-panel">
+                        <h3>Send a Direct Brief</h3>
+                        <p class="contact-subtext">Share a quick overview of your role, project scope, or inquiry.</p>
+
+                        <form class="contact-form" onsubmit="handleContactSubmit(event)">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="sender-name">Your Name</label>
+                                    <input type="text" id="sender-name" class="form-control" placeholder="Jane Doe" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="sender-email">Work Email</label>
+                                    <input type="email" id="sender-email" class="form-control" placeholder="jane@company.com" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="inquiry-type">Inquiry Type</label>
+                                <select id="inquiry-type" class="form-control">
+                                    <option value="Full-Time Opportunity">Full-Time Role / Recruitment</option>
+                                    <option value="Technical Project Analysis">Technical Project Analysis / Consulting</option>
+                                    <option value="Software / Web Development">Software / Web Engineering</option>
+                                    <option value="General Inquiry">General Collaboration</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="sender-message">Project or Role Details</label>
+                                <textarea id="sender-message" class="form-control" placeholder="Briefly describe your timeline, team, or goals..." required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn-submit">
+                                <i class="fas fa-paper-plane"></i> Dispatch Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
 
     <!-- ACMES Project Management Website Modal -->
     <div id="project-1-modal" class="modal-overlay">
@@ -120,13 +219,13 @@
             <a href="#portfolio" class="modal-close">&times;</a>
             <span class="project-category">Web Application</span>
             <h3>ACMES Project Management Website</h3>
-            <div class="divider" style="margin-left: 0;"></div>
+            <div class="divider"></div>
             <div class="modal-gallery">
                 <img src="login.png" alt="ACMES Dashboard" class="modal-gallery-img">
                 <img src="dashboard.png" alt="ACMES Login" class="modal-gallery-img">
             </div>
             <p>ACMES is a collaborative project management website built to resolve fragmented operations and bridge the gap between team workflows and software tooling. By translating complex business processes into intuitive web features, the platform successfully aligned project tracking with organizational goals to boost overall efficiency.</p>
-            <div class="tech-stack" style="justify-content: flex-start; margin-top: 20px;">
+            <div class="tech-stack">
                 <span>System Analysis</span><span>Business Mapping</span><span>Requirements</span><span>SQL</span>
             </div>
         </div>
@@ -138,35 +237,323 @@
             <a href="#portfolio" class="modal-close">&times;</a>
             <span class="project-category">UI Design & Frontend</span>
             <h3>BOOKHIVE</h3>
-            <div class="divider" style="margin-left: 0;"></div>
+            <div class="divider"></div>
             <div class="modal-gallery">
                 <img src="dashbook.png" alt="BOOKHIVE Design Catalog" class="modal-gallery-img">
                 <img src="dashbook2.png" alt="BOOKHIVE Borrowing System Interface" class="modal-gallery-img">
             </div>
             <p>BOOKHIVE is a digital library catalog system built with an emphasis on a modern, intuitive, and seamless user experience for book inventory tracking and reservations. Through clean frontend logic and meticulous layout design, the project resulted in a highly responsive, pixel-perfect web application.</p>
-            <div class="tech-stack" style="justify-content: flex-start; margin-top: 20px;">
+            <div class="tech-stack">
                 <span>UI Design</span><span>HTML5</span><span>CSS3</span><span>JavaScript</span>
             </div>
         </div>
     </div>
-
-    <section id="contact" class="bg-alt">
-        <div class="container text-center">
-            <h2 class="section-title">Initiate a Conversation</h2>
-            <div class="divider"></div>
-            <p class="section-description">Whether you need a technical partner or want to discuss full-time roles, my inbox is open.</p>
-            <div class="contact-methods">
-                <a href="tel:+639068495781" class="contact-pill"><i class="fas fa-phone"></i> 09068495781</a>
-                <a href="mailto:palmagil.darwen@dnsc.edu.ph" class="contact-pill"><i class="fas fa-envelope"></i> palmagil.darwen@dnsc.edu.ph</a>
-            </div>
-        </div>
-    </section>
 
     <footer>
         <div class="container text-center">
             <p>© 2026 Darwen Palma Gil. Engineered with precision.</p>
         </div>
     </footer>
+
+    <!-- Unified Portfolio & Circuit Canvas Script -->
+    <script>
+        function copyContact(text, btn) {
+            navigator.clipboard.writeText(text).then(() => {
+                const original = btn.textContent;
+                btn.textContent = 'Copied!';
+                btn.style.color = '#22d3ee';
+                setTimeout(() => {
+                    btn.textContent = original;
+                    btn.style.color = '';
+                }, 1800);
+            });
+        }
+
+        function handleContactSubmit(e) {
+            e.preventDefault();
+            const name = document.getElementById('sender-name').value.trim();
+            const email = document.getElementById('sender-email').value.trim();
+            const type = document.getElementById('inquiry-type').value;
+            const message = document.getElementById('sender-message').value.trim();
+
+            const subject = encodeURIComponent(`[Portfolio Inquiry - ${type}] from ${name}`);
+            const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\nInquiry Type: ${type}\n\nDetails:\n${message}`);
+
+            window.location.href = `mailto:palmagil.darwen@dnsc.edu.ph?subject=${subject}&body=${body}`;
+        }
+
+        (function () {
+            /* --- 1. Single-Page Tab Navigation --- */
+            const navTabs = document.querySelectorAll('.nav-tab');
+            const views = document.querySelectorAll('.spa-view');
+            const navLinks = document.querySelectorAll('.nav-links a');
+
+            function switchView(targetId) {
+                const targetSection = document.getElementById(targetId);
+                if (!targetSection) return;
+
+                views.forEach(view => view.classList.remove('active-view'));
+                targetSection.classList.add('active-view');
+
+                navLinks.forEach(link => {
+                    link.classList.toggle('active-tab', link.dataset.target === targetId);
+                });
+            }
+
+            navTabs.forEach(tab => {
+                tab.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const targetId = this.dataset.target;
+                    switchView(targetId);
+                    history.replaceState(null, '', '#' + targetId);
+                });
+            });
+
+            window.addEventListener('hashchange', () => {
+                const hash = window.location.hash.replace('#', '');
+                if (['home', 'expertise', 'portfolio', 'contact'].includes(hash)) {
+                    switchView(hash);
+                }
+            });
+
+            /* --- 2. Ultra-HD Circuit Board Canvas --- */
+            const canvas = document.getElementById('circuit-canvas');
+            const ctx = canvas.getContext('2d');
+            let width, height, dpr;
+            let traces = [];
+            let chips = [];
+            let sparkles = [];
+
+            function buildCircuit() {
+                traces = [];
+                chips = [];
+                sparkles = [];
+
+                const chipConfigs = [
+                    { rx: 0.87, ry: 0.17, size: 54, pins: 7 },
+                    { rx: 0.91, ry: 0.80, size: 62, pins: 8 },
+                    { rx: 0.78, ry: 0.89, size: 34, pins: 5 }
+                ];
+
+                chipConfigs.forEach(cfg => {
+                    chips.push({
+                        x: width * cfg.rx,
+                        y: height * cfg.ry,
+                        size: cfg.size,
+                        pins: cfg.pins
+                    });
+                });
+
+                const topCount = 26;
+                for (let i = 0; i < topCount; i++) {
+                    const startX = width * (0.38 + (i / topCount) * 0.62);
+                    const seg1 = height * (0.08 + (i % 5) * 0.045);
+                    const shift = (i % 2 === 0 ? 1 : -1) * (25 + (i % 4) * 18);
+                    const seg2 = seg1 + Math.abs(shift);
+                    const endY = seg2 + height * (0.06 + (i % 6) * 0.035);
+
+                    traces.push({
+                        pts: [
+                            { x: startX, y: 0 },
+                            { x: startX, y: seg1 },
+                            { x: startX + shift, y: seg2 },
+                            { x: startX + shift, y: endY }
+                        ],
+                        bright: i % 3 === 0,
+                        pulsePos: Math.random(),
+                        pulseSpeed: 0.002 + Math.random() * 0.003
+                    });
+                }
+
+                const bottomCount = 28;
+                for (let i = 0; i < bottomCount; i++) {
+                    const startX = width * (0.30 + (i / bottomCount) * 0.70);
+                    const seg1 = height - height * (0.09 + (i % 5) * 0.045);
+                    const shift = 30 + (i % 4) * 20;
+                    const seg2 = seg1 - shift;
+                    const endY = seg2 - height * (0.05 + (i % 5) * 0.03);
+
+                    traces.push({
+                        pts: [
+                            { x: startX, y: height },
+                            { x: startX, y: seg1 },
+                            { x: startX + shift, y: seg2 },
+                            { x: startX + shift, y: endY }
+                        ],
+                        bright: i % 2 === 0,
+                        pulsePos: Math.random(),
+                        pulseSpeed: 0.002 + Math.random() * 0.003
+                    });
+                }
+
+                const rightCount = 14;
+                for (let i = 0; i < rightCount; i++) {
+                    const startY = height * (0.22 + (i / rightCount) * 0.56);
+                    if (startY > height * 0.40 && startY < height * 0.60) continue;
+                    const len1 = 70 + (i % 4) * 35;
+                    const dy = startY < height * 0.5 ? 45 : -45;
+                    const len2 = 55 + (i % 3) * 25;
+
+                    traces.push({
+                        pts: [
+                            { x: width, y: startY },
+                            { x: width - len1, y: startY },
+                            { x: width - len1 - Math.abs(dy), y: startY + dy },
+                            { x: width - len1 - Math.abs(dy) - len2, y: startY + dy }
+                        ],
+                        bright: true,
+                        pulsePos: Math.random(),
+                        pulseSpeed: 0.0025 + Math.random() * 0.003
+                    });
+                }
+
+                for (let i = 0; i < 65; i++) {
+                    sparkles.push({
+                        x: width * (0.35 + Math.random() * 0.65),
+                        y: Math.random() * height,
+                        r: Math.random() * 1.8 + 0.6,
+                        alpha: Math.random() * 0.5 + 0.15,
+                        drift: (Math.random() - 0.5) * 0.15
+                    });
+                }
+            }
+
+            function resize() {
+                dpr = Math.min(window.devicePixelRatio || 1, 2);
+                width = window.innerWidth;
+                height = window.innerHeight;
+                canvas.width = width * dpr;
+                canvas.height = height * dpr;
+                ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+                buildCircuit();
+            }
+
+            window.addEventListener('resize', resize);
+            resize();
+
+            function getPointOnPolyline(pts, t) {
+                let totalLen = 0;
+                const segLens = [];
+                for (let i = 0; i < pts.length - 1; i++) {
+                    const d = Math.hypot(pts[i + 1].x - pts[i].x, pts[i + 1].y - pts[i].y);
+                    segLens.push(d);
+                    totalLen += d;
+                }
+                let target = t * totalLen;
+                for (let i = 0; i < segLens.length; i++) {
+                    if (target <= segLens[i]) {
+                        const localT = segLens[i] === 0 ? 0 : target / segLens[i];
+                        return {
+                            x: pts[i].x + (pts[i + 1].x - pts[i].x) * localT,
+                            y: pts[i].y + (pts[i + 1].y - pts[i].y) * localT
+                        };
+                    }
+                    target -= segLens[i];
+                }
+                return pts[pts.length - 1];
+            }
+
+            function drawChip(chip) {
+                const half = chip.size / 2;
+                ctx.save();
+
+                ctx.fillStyle = 'rgba(4, 16, 38, 0.9)';
+                ctx.strokeStyle = 'rgba(34, 211, 238, 0.45)';
+                ctx.lineWidth = 1.2;
+                ctx.shadowBlur = 14;
+                ctx.shadowColor = 'rgba(14, 165, 233, 0.35)';
+                ctx.fillRect(chip.x - half, chip.y - half, chip.size, chip.size);
+                ctx.strokeRect(chip.x - half, chip.y - half, chip.size, chip.size);
+
+                const inner = half * 0.65;
+                ctx.strokeStyle = 'rgba(56, 189, 248, 0.25)';
+                ctx.lineWidth = 0.8;
+                ctx.strokeRect(chip.x - inner, chip.y - inner, inner * 2, inner * 2);
+
+                const step = (chip.size * 0.72) / (chip.pins - 1);
+                const startOffset = -chip.size * 0.36;
+                ctx.strokeStyle = 'rgba(34, 211, 238, 0.5)';
+                ctx.lineWidth = 1;
+
+                for (let p = 0; p < chip.pins; p++) {
+                    const offset = startOffset + p * step;
+                    ctx.beginPath();
+                    ctx.moveTo(chip.x + offset, chip.y - half);
+                    ctx.lineTo(chip.x + offset, chip.y - half - 8);
+                    ctx.moveTo(chip.x + offset, chip.y + half);
+                    ctx.lineTo(chip.x + offset, chip.y + half + 8);
+                    ctx.moveTo(chip.x - half, chip.y + offset);
+                    ctx.lineTo(chip.x - half - 8, chip.y + offset);
+                    ctx.moveTo(chip.x + half, chip.y + offset);
+                    ctx.lineTo(chip.x + half + 8, chip.y + offset);
+                    ctx.stroke();
+                }
+
+                ctx.restore();
+            }
+
+            function draw() {
+                ctx.clearRect(0, 0, width, height);
+
+                sparkles.forEach(s => {
+                    s.y += s.drift;
+                    if (s.y < 0) s.y = height;
+                    if (s.y > height) s.y = 0;
+
+                    ctx.beginPath();
+                    ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+                    ctx.fillStyle = `rgba(56, 189, 248, ${s.alpha})`;
+                    ctx.fill();
+                });
+
+                chips.forEach(drawChip);
+
+                traces.forEach(tr => {
+                    const pts = tr.pts;
+                    ctx.beginPath();
+                    ctx.moveTo(pts[0].x, pts[0].y);
+                    for (let i = 1; i < pts.length; i++) {
+                        ctx.lineTo(pts[i].x, pts[i].y);
+                    }
+                    ctx.strokeStyle = tr.bright
+                        ? 'rgba(14, 165, 233, 0.35)'
+                        : 'rgba(30, 64, 175, 0.28)';
+                    ctx.lineWidth = tr.bright ? 1.2 : 0.9;
+                    ctx.stroke();
+
+                    const end = pts[pts.length - 1];
+                    ctx.beginPath();
+                    ctx.arc(end.x, end.y, tr.bright ? 2.6 : 2, 0, Math.PI * 2);
+                    ctx.fillStyle = tr.bright ? '#22d3ee' : '#0284c7';
+                    ctx.fill();
+                    if (tr.bright) {
+                        ctx.beginPath();
+                        ctx.arc(end.x, end.y, 4.5, 0, Math.PI * 2);
+                        ctx.strokeStyle = 'rgba(34, 211, 238, 0.35)';
+                        ctx.lineWidth = 0.8;
+                        ctx.stroke();
+                    }
+
+                    tr.pulsePos += tr.pulseSpeed;
+                    if (tr.pulsePos > 1) tr.pulsePos = 0;
+
+                    const pos = getPointOnPolyline(pts, tr.pulsePos);
+                    ctx.save();
+                    ctx.beginPath();
+                    ctx.arc(pos.x, pos.y, 2, 0, Math.PI * 2);
+                    ctx.fillStyle = '#67e8f9';
+                    ctx.shadowBlur = 12;
+                    ctx.shadowColor = '#22d3ee';
+                    ctx.fill();
+                    ctx.restore();
+                });
+
+                requestAnimationFrame(draw);
+            }
+
+            draw();
+        })();
+    </script>
 
 </body>
 </html>
