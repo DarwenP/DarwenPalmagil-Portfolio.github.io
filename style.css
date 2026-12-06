@@ -19,17 +19,18 @@
     padding: 0;
     box-sizing: border-box;
 }
-
 html, body {
     height: 100vh;
     width: 100vw;
     overflow: hidden;
+    font-size: 17px; /* Scales all rem-based text up by ~6% */
     background: radial-gradient(circle at 75% 45%, #071936 0%, #030a18 55%, #010308 100%);
     color: var(--text-main);
     font-family: 'Inter', sans-serif;
     line-height: 1.6;
     display: flex;
     flex-direction: column;
+}
 }
 
 #circuit-canvas {
