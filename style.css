@@ -857,5 +857,14 @@ footer {
         left: 40%;
         right: 40%;
         bottom: 5px;
+       /* Hide hamburger menu on desktop */
+#menu-toggle {
+    display: none;
+}
+
+/* Show hamburger menu only on mobile */
+@media screen and (max-width: 768px) {
+    #menu-toggle {
+        display: flex;
     }
 }
