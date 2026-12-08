@@ -37,20 +37,45 @@
     </header>
 
     <main class="spa-stage">
-        <!-- VIEW 1: HOME -->
-        <section id="home" class="hero spa-view active-view">
-            <div class="container hero-container">
-                <div class="hero-text">
-                    <span class="greeting">Available for new opportunities</span>
-                    <h1>Darwen Palma Gil</h1>
-                    <h2>Technical Project Analyst & Software Engineer</h2>
-                    <p>Bridging the gap between business strategy and technical execution. I specialize in breaking down complex requirements, architecting workflows, and delivering clear technical documentation.</p>
-                </div>
-                <div class="hero-image">
-                    <img src="darwen.png" alt="Darwen Palma Gil">
-                </div>
+     <!-- VIEW 1: HOME -->
+<section id="home" class="hero spa-view active-view">
+    <div class="container hero-container">
+
+        <!-- LEFT: CERTIFICATES -->
+        <aside class="certificates-showcase">
+            <p class="certificates-heading">CERTIFICATIONS</p>
+
+           <a class="certificate-preview" href="#html-certificate-modal">
+    <img src="html-essentials-preview.png" alt="HTML Essentials">
+    <span>HTML Essentials</span>
+</a>
+
+<a class="certificate-preview" href="#cyber-certificate-modal">
+    <img src="cybersecurity-essentials-preview.png" alt="Cybersecurity Essentials">
+    <span>Cybersecurity Essentials</span>
+</a>
+        </aside>
+
+        <!-- RIGHT: INTRODUCTION AND PROFILE -->
+        <div class="hero-main">
+            <div class="hero-text">
+                <span class="greeting">Available for new opportunities</span>
+                <h1>Darwen Palma Gil</h1>
+                <h2>Technical Project Analyst & Software Engineer</h2>
+                <p>
+                    Bridging the gap between business strategy and technical execution.
+                    I specialize in breaking down complex requirements, architecting
+                    workflows, and delivering clear technical documentation.
+                </p>
             </div>
-        </section>
+
+            <div class="hero-image">
+                <img src="darwen.png" alt="Darwen Palma Gil">
+            </div>
+        </div>
+
+    </div>
+</section>
 
         <!-- VIEW 2: EXPERTISE -->
         <section id="expertise" class="spa-view">
@@ -255,7 +280,74 @@
             </div>
         </div>
     </div>
+<!-- HTML ESSENTIALS CERTIFICATE MODAL -->
+<div id="html-certificate-modal" class="modal-overlay certificate-modal">
+    <div class="modal-content certificate-modal-content">
+        <a href="#home" class="modal-close">&times;</a>
 
+        <h3>HTML Essentials</h3>
+<div class="divider"></div>
+
+<p class="certificate-description">
+        This course covers the fundamentals of HTML, including the use of elements and tags to structure and organize web pages.
+         It introduces the basic concepts of website development.
+
+</p>
+
+<div class="certificate-modal-layout">
+            <img src="html-essentials-preview.png"
+                 alt="HTML Essentials Certificate">
+
+            <div class="certificate-details">
+                <p><strong>Recipient:</strong> Darwen Palma Gil</p>
+                <p><strong>Issuing Organization:</strong> DICT-ITU DTC Initiative</p>
+                <p><strong>Program:</strong> Cisco Networking Academy</p>
+                <p><strong>Completion Date:</strong> May 30, 2026</p>
+
+                <a href="html-essentials.pdf"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="certificate-pdf-link">
+                    <i class="fas fa-file-pdf"></i> View Full Certificate
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- CYBERSECURITY ESSENTIALS CERTIFICATE MODAL -->
+<div id="cyber-certificate-modal" class="modal-overlay certificate-modal">
+    <div class="modal-content certificate-modal-content">
+        <a href="#home" class="modal-close">&times;</a>
+
+        <h3>Cybersecurity Essentials</h3>
+    <div class="divider"></div>
+
+    <p class="certificate-description">
+       This certification strengthened my knowledge of cybersecurity fundamentals,
+            including common cyber threats, security practices, and ways to protect digital information.
+</p>
+
+<div class="certificate-modal-layout">
+            <img src="cybersecurity-essentials-preview.png"
+                 alt="Cybersecurity Essentials Certificate">
+
+            <div class="certificate-details">
+                <p><strong>Recipient:</strong> Darwen Palma Gil</p>
+                <p><strong>Issuing Organization:</strong> Davao del Norte State College</p>
+                <p><strong>Program:</strong> Cisco Networking Academy</p>
+                <p><strong>Completion Date:</strong> May 31, 2026</p>
+
+                <a href="cybersecurity-essentials.pdf"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="certificate-pdf-link">
+                    <i class="fas fa-file-pdf"></i> View Full Certificate
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
     <footer>
         <div class="container text-center">
             <p>© 2026 Darwen Palma Gil. Engineered with precision.</p>
