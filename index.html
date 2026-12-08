@@ -20,10 +20,17 @@
                     <path d="M19 6h-3V4c0-1.11-.89-2-2-2h-4c-1.11 0-2 .89-2 2v2H5c-1.11 0-2 .89-2 2v12c0 1.11.89 2 2 2h14c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-9-2h4v2h-4V4zm9 16H5V8h14v12z"/>
                 </svg>
             </a>
-            <ul class="nav-links">
+
+            <button class="menu-toggle" id="menu-toggle" type="button"
+                    aria-label="Open navigation menu" aria-expanded="false"
+                    aria-controls="nav-links">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
                 <li><a href="#home" class="nav-tab active-tab" data-target="home">Home</a></li>
                 <li><a href="#expertise" class="nav-tab" data-target="expertise">Expertise</a></li>
-                <li><a href="#portfolio" class="nav-tab" data-target="portfolio">Selected Projects</a></li>
+                <li><a href="#portfolio" class="nav-tab" data-target="portfolio">Projects</a></li>
                 <li><a href="#contact" class="nav-tab" data-target="contact">Contact</a></li>
             </ul>
         </nav>
@@ -553,7 +560,33 @@
 
             draw();
         })();
-    </script>
 
+        /* --- 3. Mobile Navigation Menu --- */
+        const menuToggle = document.getElementById('menu-toggle');
+        const navLinks = document.getElementById('nav-links');
+
+        menuToggle.addEventListener('click', function () {
+            const isOpen = navLinks.classList.toggle('show-menu');
+
+            menuToggle.setAttribute('aria-expanded', isOpen);
+            menuToggle.setAttribute(
+                'aria-label',
+                isOpen ? 'Close navigation menu' : 'Open navigation menu'
+            );
+
+            menuToggle.innerHTML = isOpen
+                ? '<i class="fas fa-times"></i>'
+                : '<i class="fas fa-bars"></i>';
+        });
+
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', function () {
+                navLinks.classList.remove('show-menu');
+                menuToggle.setAttribute('aria-expanded', 'false');
+                menuToggle.setAttribute('aria-label', 'Open navigation menu');
+                menuToggle.innerHTML = '<i class="fas fa-bars"></i>';
+            });
+        });
+    </script>
 </body>
 </html>
